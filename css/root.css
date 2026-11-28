@@ -29,10 +29,10 @@
   --color-kermes: #FF008B; 
   --color-yedid: #F1841B;
   --color-yedid2: #aab0b0; 
-  /* Font weights */ 
+  /* Font weights */  
   --lighten:100;
   --light: 300;
-  --regular: 400;  
+  --regular: 400;   
   --medium: 500;
   --semi-bold: 600; 
   --bold: 900;
